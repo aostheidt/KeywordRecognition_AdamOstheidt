@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "KeywordRecognition_AdamOstheidt", "KeywordRecognition_AdamOstheidt\KeywordRecognition_AdamOstheidt.pyproj", "{B63CFD86-0A8A-4EF0-B7D7-E0CDF5448374}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B63CFD86-0A8A-4EF0-B7D7-E0CDF5448374}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B63CFD86-0A8A-4EF0-B7D7-E0CDF5448374}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C9032DA-DD7F-4460-A910-100EB9360252}
+	EndGlobalSection
+EndGlobal
