@@ -50,20 +50,18 @@ To discover a starting threshold, set `python evaluate.py`  as startup file and 
 
 **Features.** Spectrogram, the Mel filterbank, log Mel energies, and the mean-normalized features that DTW compares.
 
-![Features](Output/features.png)
+![Features](KeywordRecognition_AdamOstheidt/Output/features.png)
 
 **DTW.** The orange line is the cheapest way to line up the input with a template. Dark cells are frames that differ a lot.
 
-![DTW alignment](Output/dtw_alignment.png)
-
+![DTW alignment](KeywordRecognition_AdamOstheidt/Output/dtw_alignment.png)  
 **One input against all ten templates.**
 
-![Template distances](Output/template_distances.png)
+![Template distances](KeywordRecognition_AdamOstheidt/Output/template_distances.png)
 
 **All test recordings.** Points at or below the dashed line are accepted.
 
-![Test distances](Output/test_distances.png)
-
+![Test distances](KeywordRecognition_AdamOstheidt/Output/test_distances.png)
 With the suggested threshold of 4.80, 3 of 5 code-word recordings were accepted and 12 of 13 other words were rejected. The threshold was chosen on these same recordings, so these numbers are optimistic. The test set is small and all recordings are from one speaker.
 
 ## Design decisions
