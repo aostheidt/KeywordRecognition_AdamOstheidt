@@ -4,13 +4,15 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>b63cfd86-0a8a-4ef0-b7d7-e0cdf5448374</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>KeywordRecognition_AdamOstheidt.py</StartupFile>
+    <StartupFile>main.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
     <Name>KeywordRecognition_AdamOstheidt</Name>
     <RootNamespace>KeywordRecognition_AdamOstheidt</RootNamespace>
+    <InterpreterId>
+    </InterpreterId>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -21,7 +23,13 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="KeywordRecognition_AdamOstheidt.py" />
+    <Compile Include="dtw.py" />
+    <Compile Include="evaluate.py" />
+    <Compile Include="framing.py" />
+    <Compile Include="mfcc.py" />
+    <Compile Include="wav_functions.py" />
+    <Compile Include="main.py" />
+    <Compile Include="preprocess.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
